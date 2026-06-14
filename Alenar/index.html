@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Philip Maximillan Aleñar</title>
+  <meta name="description" content="Portfolio of Philip Maximillan Aleñar — developer & designer building full systems end-to-end, from database schema to the last pixel." />
+  <meta name="theme-color" content="#0a0a0c" />
+  <meta property="og:title" content="Philip Maximillan Aleñar — Portfolio" />
+  <meta property="og:description" content="Developer & designer building full systems end-to-end." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Hanken+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Noise grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Ambient blueprint backdrop -->
+  <div class="backdrop" aria-hidden="true">
+    <div class="backdrop__grid"></div>
+    <div class="backdrop__glow"></div>
+  </div>
+
+  <!-- Top navigation -->
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="#top" aria-label="Philip Maximillan Aleñar — home">
+        <span class="nav__mark" aria-hidden="true">P</span>
+        <span class="nav__name">Philip Maximillan <em>Aleñar</em></span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#projects" data-link="projects">Work</a></li>
+        <li><a href="#certificates" data-link="certificates">Credentials</a></li>
+        <li><a href="#about" data-link="about">About</a></li>
+      </ul>
+      <a class="nav__cta" href="#contact" data-magnetic>
+        <span>Get in touch</span>
+        <span class="nav__cta-arrow" aria-hidden="true">↗</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ① HERO -->
+    <section class="hero" aria-label="Introduction">
+      <p class="hero__eyebrow mono reveal">
+        <span class="badge__pulse" aria-hidden="true"></span>
+        AVAILABLE FOR WORK — DAVAO, PH — © 2026
+      </p>
+
+      <h1 class="hero__title">
+        <span class="hero__line reveal" style="--i:1">Philip</span>
+        <span class="hero__line reveal" style="--i:2">Maximillan</span>
+        <span class="hero__line hero__line--accent reveal" style="--i:3"><em>Aleñar</em></span>
+      </h1>
+
+      <div class="hero__deck">
+        <div class="hero__lead reveal" style="--i:4">
+          <p class="hero__blurb">
+            Developer &amp; designer building applications that bridge
+            <strong>functionality</strong> and <strong>experience</strong> —
+            from <strong>backend logic</strong> to the <strong>last pixel</strong>.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#projects" data-magnetic>View work <span aria-hidden="true">↘</span></a>
+            <a class="btn btn--ghost" href="#contact" data-magnetic>Say hello</a>
+          </div>
+        </div>
+
+        <aside class="hero__card reveal" style="--i:5" aria-label="Quick facts">
+          <div class="hero__card-row">
+            <span class="mono">// STATUS</span>
+            <span class="mono hero__card-live">OPEN</span>
+          </div>
+          <dl class="hero__stats">
+            <div>
+              <dt class="mono">Years</dt>
+              <dd><span class="num" data-count="3">0</span><span class="plus">+</span></dd>
+            </div>
+            <div>
+              <dt class="mono">Projects</dt>
+              <dd><span class="num" data-count="15">0</span></dd>
+            </div>
+            <div>
+              <dt class="mono">Certs</dt>
+              <dd><span class="num" data-count="3">0</span></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      <a class="hero__scroll mono" href="#projects" aria-label="Scroll to projects">
+        <span class="scroll-arrow" aria-hidden="true">↓</span> SCROLL TO EXPLORE
+      </a>
+    </section>
+
+    <!-- ② TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>INTERFACE DESIGN <i>✦</i> CREATIVE DEVELOPMENT <i>✦</i> DESIGN SYSTEMS <i>✦</i> FULL-STACK BUILDS <i>✦</i> ART DIRECTION <i>✦</i>&nbsp;</span>
+        <span>INTERFACE DESIGN <i>✦</i> CREATIVE DEVELOPMENT <i>✦</i> DESIGN SYSTEMS <i>✦</i> FULL-STACK BUILDS <i>✦</i> ART DIRECTION <i>✦</i>&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ③ PROJECTS -->
+    <section class="projects" id="projects" aria-label="Projects">
+      <div class="section-head">
+        <span class="section-head__num mono reveal">01 / WORK</span>
+        <h2 class="section-head__title reveal">Selected <em>Projects</em></h2>
+        <p class="section-head__note mono reveal">Built end-to-end —<br />design through deploy.</p>
+      </div>
+
+      <div class="projects__list">
+        <div class="project reveal" style="--i:0"
+             data-gallery="agriprofile"
+             data-preview="assets/agriprofile/Screenshot 2026-06-11 183626.png">
+          <span class="project__no mono">01</span>
+          <div class="project__main">
+            <h3 class="project__title">AgriProfile System</h3>
+            <p class="project__desc">Data-driven agricultural governance — farmer profiling, geotagging &amp; yield forecasting in one platform.</p>
+            <ul class="project__stack mono" aria-label="Built with">
+              <li>Django</li><li>Flutter</li><li>Tailwind</li><li>Firebase</li><li>Figma</li><li>ML</li>
+            </ul>
+          </div>
+          <span class="project__tag mono">Featured</span>
+          <span class="project__year mono">2026</span>
+          <span class="project__arrow" aria-hidden="true">↗</span>
+        </div>
+
+        <div class="project reveal" style="--i:1"
+             data-gallery="hardwhere"
+             data-preview="assets/hardwhere/hardwhere.onrender.com_.png">
+          <span class="project__no mono">02</span>
+          <div class="project__main">
+            <h3 class="project__title">HardWhere Startup</h3>
+            <p class="project__desc">A local-first hardware marketplace — browsing, ordering, real-time tracking &amp; store-to-customer messaging.</p>
+            <ul class="project__stack mono" aria-label="Built with">
+              <li>Django</li><li>Flutter</li><li>Tailwind</li><li>Firebase</li><li>Figma</li>
+            </ul>
+          </div>
+          <span class="project__year mono">2026</span>
+          <span class="project__arrow" aria-hidden="true">↗</span>
+        </div>
+
+        <div class="project reveal" style="--i:2"
+             data-gallery="sprig"
+             data-preview="assets/sprig/Screenshot_20260611-183816.png">
+          <span class="project__no mono">03</span>
+          <div class="project__main">
+            <h3 class="project__title">Sprig Mobile App</h3>
+            <p class="project__desc">Cross-platform app diagnosing tomato-leaf disease from a photo — on-device ML, ranked predictions, zero-network inference.</p>
+            <ul class="project__stack mono" aria-label="Built with">
+              <li>Figma</li><li>Flutter</li><li>TF Lite</li><li>Python</li><li>ML</li>
+            </ul>
+          </div>
+          <span class="project__year mono">2026</span>
+          <span class="project__arrow" aria-hidden="true">↗</span>
+        </div>
+
+        
+
+      <!-- cursor-trailing project preview -->
+      <div class="project-preview" aria-hidden="true">
+        <img class="project-preview__img" alt="" decoding="async" />
+      </div>
+    </section>
+
+    <!-- ④ CERTIFICATES -->
+    <section class="certs" id="certificates" aria-label="Certificates">
+      <div class="section-head">
+        <span class="section-head__num mono reveal">02 / CREDENTIALS</span>
+        <h2 class="section-head__title reveal">Proof of <em>Practice</em></h2>
+        <p class="section-head__note mono reveal">Credentials, earned —<br />not collected.</p>
+      </div>
+
+      <ul class="certs__grid">
+        <li class="cert reveal" style="--i:0" data-cert="assets/certificates/cert.png">
+          <span class="cert__seal mono" aria-hidden="true">01</span>
+          <div class="cert__body">
+            <h3 class="cert__title">Certificate of Content Completion</h3>
+            <p class="cert__issuer">Wadhwani Foundation</p>
+          </div>
+          <div class="cert__side">
+            <span class="cert__year mono">2026</span>
+            <span class="cert__verify mono">VIEW <i aria-hidden="true">↗</i></span>
+          </div>
+        </li>
+
+        <li class="cert reveal" style="--i:1">
+          <span class="cert__seal mono" aria-hidden="true">02</span>
+          <div class="cert__body">
+            <h3 class="cert__title">Certificate of Participation</h3>
+            <p class="cert__issuer">Davao del Norte State College — Level App 3.0</p>
+          </div>
+          <div class="cert__side">
+            <span class="cert__year mono">2026</span>
+            <span class="cert__verify mono">VIEW <i aria-hidden="true">↗</i></span>
+          </div>
+        </li>
+
+        <li class="cert reveal" style="--i:2" data-cert="assets/certificates/certificate3.jpg">
+          <span class="cert__seal mono" aria-hidden="true">03</span>
+          <div class="cert__body">
+            <h3 class="cert__title">Certificate of Recognition</h3>
+            <p class="cert__issuer">DNSC Level App 3.0 — Poster Design, 1st Placer</p>
+          </div>
+          <div class="cert__side">
+            <span class="cert__year mono">2026</span>
+            <span class="cert__verify mono">VIEW <i aria-hidden="true">↗</i></span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ⑤ ABOUT -->
+    <section class="about" id="about" aria-label="About">
+      <div class="section-head">
+        <span class="section-head__num mono reveal">03 / PROFILE</span>
+        <h2 class="section-head__title reveal">About <em>Philip</em></h2>
+      </div>
+      <div class="about__grid">
+        <figure class="about__portrait reveal">
+          <div class="about__frame">
+            <img
+              class="portrait__art"
+              src="assets/userphoto/photo.png"
+              alt="Portrait of Philip Maximillan Aleñar"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="about__frame-tag mono" aria-hidden="true">PMA — EST. 2004</span>
+          </div>
+        </figure>
+        <div class="about__copy">
+          <p class="about__lede reveal">I’m a developer first — design enough to know what I’m building, code enough to build all of it.</p>
+          <p class="reveal">I ship full systems, not just screens: platforms that turn messy data into decisions, apps that work where the internet doesn’t, and tools that quietly run someone’s entire <em>operation</em>. From database schema to the last pixel, I build it end-to-end.</p>
+          <p class="reveal">Off the clock I tinker with side projects, collect mechanical keyboards, and over-engineer my espresso.</p>
+          <ul class="about__stack mono reveal" aria-label="Tools and skills">
+            <li>Figma</li><li>Django</li><li>Laravel</li><li>JavaScript</li><li>Firebase</li><li>Tailwind CSS</li><li>Cloudinary</li><li>MariaDB</li><li>Flutter</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑥ CONTACT -->
+    <section class="contact" id="contact" aria-label="Contact">
+      <p class="contact__kicker mono reveal">HAVE A PROJECT IN MIND?</p>
+      <a class="contact__mail reveal" href="mailto:alenar.philipmaximillan@dnsc.edu.ph" data-copy-email="alenar.philipmaximillan@dnsc.edu.ph">
+        <span class="contact__line">Let’s build</span>
+        <span class="contact__line"><em>something</em> <span class="contact__arrow" aria-hidden="true">↗</span></span>
+      </a>
+      <div class="contact__links reveal">
+        <a class="pill mono" href="mailto:alenar.philipmaximillan@dnsc.edu.ph" data-copy-email="alenar.philipmaximillan@dnsc.edu.ph" data-magnetic>EMAIL</a>
+        <a class="pill mono" href="https://github.com/Philmaxxxx" target="_blank" rel="noopener" data-magnetic>GITHUB</a>
+        <a class="pill mono" href="https://www.linkedin.com/" target="_blank" rel="noopener" data-magnetic>LINKEDIN</a>
+        <a class="pill mono" href="https://web.facebook.com/alenar.philipmaximillan" target="_blank" rel="noopener" data-magnetic>FACEBOOK</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="mono">© 2026 PHILIP MAXIMILLAN ALEÑAR</p>
+    <p class="mono">DESIGNED &amp; BUILT BY HAND</p>
+    <a class="mono footer__top" href="#top">BACK TO TOP ↑</a>
+  </footer>
+
+  <!-- Project / certificate gallery lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <figure class="lightbox__panel">
+      <header class="lightbox__head">
+        <h3 class="lightbox__title" id="lightbox-title"></h3>
+        <span class="lightbox__count mono" aria-hidden="true"></span>
+        <button class="lightbox__close" type="button" data-lightbox-close aria-label="Close gallery">✕</button>
+      </header>
+      <div class="lightbox__stage">
+        <button class="lightbox__arrow lightbox__arrow--prev" type="button" data-lightbox-prev aria-label="Previous image">←</button>
+        <img class="lightbox__img" alt="" />
+        <button class="lightbox__arrow lightbox__arrow--next" type="button" data-lightbox-next aria-label="Next image">→</button>
+      </div>
+      <div class="lightbox__dots" role="tablist" aria-label="Gallery images"></div>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
